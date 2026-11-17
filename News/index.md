@@ -1,5 +1,9 @@
 # News
 
+## [Paper] [Global Public EV Charging Station Siting Patterns Published in Sustainable Cities and Society](./2026-11-17)
+
+We are delighted to announce that our research paper titled “From Points to Patterns: Global Spatial Siting Patterns of Public Electric Vehicle Charging Stations” has been published in Sustainable Cities and Society in November 2026...
+
 ## [Talk] [Presentation on Global EV Report at the ASEAN-China New Energy Vehicle Cooperation Capacity Building Workshop](./2026-11-1)
 
 Dr. Chengxiang (Tony) Zhuge was invited by the Global Sustainable Transport Innovation and Knowledge Center (GSTIKC) to speak at the ASEAN-China New Energy Vehicle Cooperation Capacity Building Workshop in Changzhou on 23 October 2026....
