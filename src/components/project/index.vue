@@ -54,7 +54,7 @@ const imageProjects = [
      code: ""
    },
    {
-     title: "Network structure shapes system costs and emissions of bus electrification",
+     title: "Bus network structure shapes electrification costs and emissions across 224 Chinese cities",
      image: image3,
      link: "https://globalevdata.github.io/ChinaEBus/",
      paper: "",
