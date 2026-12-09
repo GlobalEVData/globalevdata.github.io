@@ -1,5 +1,9 @@
 # News
 
+## [Talk] [Invited Guest Talk at TU Dortmund University, Germany](./2026-12-9)
+
+On December 9, 2026, Ruichen Ma of the Global EV Data Initiative gave an invited online talk...
+
 ## [Paper] [Global Public EV Charging Station Siting Patterns Published in Sustainable Cities and Society](./2026-11-17)
 
 We are delighted to announce that our research paper titled “From Points to Patterns: Global Spatial Siting Patterns of Public Electric Vehicle Charging Stations” has been published in Sustainable Cities and Society in November 2026...
