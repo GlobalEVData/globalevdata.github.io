@@ -2,7 +2,7 @@
 
 ## [Talk] [Invited Guest Talk at TU Dortmund University, Germany](./2026-12-9)
 
-On December 9, 2026, Ruichen Ma of the Global EV Data Initiative gave an invited online talk...
+On December 9, 2026, Ruichen Ma of the Global EV Data Initiative gave an invited online talk titled “Geospatial Data Applications in EV Charging Accessibility.” The talk was part of “Adoption of E-Mobility,”...
 
 ## [Paper] [Global Public EV Charging Station Siting Patterns Published in Sustainable Cities and Society](./2026-11-17)
 
