@@ -1,5 +1,9 @@
 # News
 
+## [Conference] [Conference Oral Presentation at Hong Kong Geography Day 2026](./2026-12-14)
+
+Three members of our research group, the Global EV Data Initiative, Ruichen Ma, Ding Chen and Zili Tian, delivered presentations at Hong Kong Geography Day 2026 (HKGD 2026)...
+
 ## [Talk] [Invited Guest Talk at TU Dortmund University, Germany](./2026-12-9)
 
 On December 9, 2026, Ruichen Ma of the Global EV Data Initiative gave an invited online talk titled “Geospatial Data Applications in EV Charging Accessibility.” The talk was part of “Adoption of E-Mobility,”...
